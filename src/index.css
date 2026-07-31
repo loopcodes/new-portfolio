@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  /* Colors */
+  --color-background: #09090b;
+  --color-surface: #111113;
+  --color-card: #18181b;
+
+  --color-text: #fafafa;
+  --color-text-muted: #a1a1aa;
+
+  --color-border: #27272a;
+  --color-primary: #305CDE;
+
+  /* Radius */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+
+  /* Layout */
+  --container-width: 1280px;
+
+  /* Motion */
+  --transition: 200ms ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-text);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
